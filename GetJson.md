@@ -16,3 +16,15 @@ GetJson(<URL>)
 **Возвращаемое значение:**
 
 `Произвольный` - Полученное содержимое по URL в формате JSON.
+
+**Пример:**
+
+``` bsl
+Json = Curl.GetJson("https://example.com/v1/api");
+```
+
+``` bsl
+Json = Curl
+        .Get("https://example.com/v1/api")
+        .ОтветКакJson();
+```
