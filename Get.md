@@ -16,5 +16,5 @@ Get(<URL>)
 **Пример:**
 
 ``` bsl
-Curl.Get("https://example.com/");
+Curl.Get("https://httpbin.org/get");
 ```
