@@ -16,3 +16,15 @@ GetString(<URL>)
 **Возвращаемое значение:**
 
 `Строка` - Полученное содержимое по URL в текстовом формате.
+
+**Пример:**
+
+``` bsl
+Текст = Curl.GetString("https://example.com/");
+```
+
+``` bsl
+Текст = Curl
+        .Get("ftp://ftp.example.com/README")
+        .ОтветКакТекст();
+```
