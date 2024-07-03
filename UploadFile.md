@@ -17,3 +17,17 @@ UploadFile(<URL>, <Файл>)
 **Примечание:**
 
 Для HTTP(S) будет использован метод PUT.
+
+**Примеры:**
+
+Передача файла на FTP сервер:
+
+``` bsl
+Curl.UploadFile("ftp://ftp.example.com/new.zip", Файл);
+```
+
+Передача файла по протоколу HTTP (PUT):
+
+``` bsl
+Curl.UploadFile("https://example.com/new.html", Файл);
+```
