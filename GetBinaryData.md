@@ -22,9 +22,3 @@ GetBinaryData(<URL>)
 ``` bsl
 ДвоичныеДанные = Curl.GetBinaryData("ftp://ftp.example.com/file.zip");
 ```
-
-``` bsl
-ДвоичныеДанные = Curl
-        .Get("https://example.com/file.zip")
-        .ОтветКакДвоичныеДанные();
-```
