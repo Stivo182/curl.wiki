@@ -22,9 +22,3 @@ GetJson(<URL>)
 ``` bsl
 Json = Curl.GetJson("https://example.com/v1/api");
 ```
-
-``` bsl
-Json = Curl
-        .Get("https://example.com/v1/api")
-        .ОтветКакJson();
-```
