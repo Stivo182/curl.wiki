@@ -22,9 +22,3 @@ GetString(<URL>)
 ``` bsl
 Текст = Curl.GetString("https://example.com/");
 ```
-
-``` bsl
-Текст = Curl
-        .Get("ftp://ftp.example.com/README")
-        .ОтветКакТекст();
-```
