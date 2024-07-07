@@ -20,5 +20,6 @@
 ``` bsl
 Curl
    .ДобавитьЗаписьMultipart("Name", "Tom", "text/plain")
+   .ДобавитьЗаписьMultipart("Age", "45")
    .Отправить("https://httpbin.org/post");
 ```
