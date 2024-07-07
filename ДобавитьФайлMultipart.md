@@ -20,6 +20,7 @@
 
 ``` bsl
 Curl
-   .ДобавитьФайлMultipart("file", "c:/path/to/file.pdf", "application/pdf", "ticket.pdf")
+   .ДобавитьФайлMultipart("file1", "c:/path/to/file.pdf", "application/pdf", "ticket.pdf")
+   .ДобавитьФайлMultipart("file2", "c:/path/to/booking.pdf")
    .Отправить("https://httpbin.org/post");
 ```
