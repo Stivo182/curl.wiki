@@ -14,3 +14,19 @@
 ### Описание
 
 (HTTP) Устанавливает Digest-аутентификацию.
+
+## Пример
+
+**1С:**
+
+``` bsl
+Curl
+    .АутентификацияDigest("user", "secret")
+    .Получить("https://httpbin.org/get");
+```
+
+**bash:**
+
+``` sh
+curl "https://httpbin.org/get" --user "user:secret" --digest
+```
