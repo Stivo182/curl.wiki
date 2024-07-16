@@ -28,5 +28,5 @@ Curl
 **bash:**
 
 ``` sh
-curl "https://httpbin.org/get" --user "user:secret" --digest
+curl 'https://httpbin.org/get' --user 'user:secret' --digest
 ```
