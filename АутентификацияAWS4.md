@@ -16,3 +16,17 @@
 ### Описание
 
 (HTTP) Устанавливает AWS V4 Signature аутентификацию.
+
+**1С:**
+
+``` bsl
+Curl
+    .АутентификацияAWS4("access_key", "secret_key", "eu-west-1", "s3")
+    .Получить("https://httpbin.org/get");
+```
+
+**bash:**
+
+``` sh
+curl 'https://httpbin.org/get' --user 'access_key:secret_key' --aws-sigv4 'aws:amz:eu-west-1:s3'
+```
