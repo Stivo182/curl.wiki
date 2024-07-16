@@ -19,15 +19,12 @@
 
 ``` bsl
 Curl
-    .УстановитьПрокси("https", "127.0.0.1", 1080)
-    .АутентификацияПрокси("user", "secret")
+    .АутентификацияDigest("user", "secret")
     .Получить("https://httpbin.org/get");
 ```
 
 Команда curl:
 
 ``` sh
-curl 'https://httpbin.org/get' \
-  --proxy 'https://127.0.0.1:1080' \
-  --proxy-user 'user:secret'
+curl 'https://httpbin.org/get' --user 'user:secret' --digest
 ```
