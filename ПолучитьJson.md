@@ -23,7 +23,7 @@
 Json = Curl.ПолучитьJson("https://example.com/v1/api");
 ```
 
-Приведет к выполнению команды:
+Команда curl:
 
 ``` sh
 curl 'https://example.com/v1/api'
