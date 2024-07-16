@@ -17,15 +17,13 @@
 
 ## Пример
 
-**1С:**
-
 ``` bsl
 Curl
     .АутентификацияDigest("user", "secret")
     .Получить("https://httpbin.org/get");
 ```
 
-**bash:**
+bash:
 
 ``` sh
 curl 'https://httpbin.org/get' --user 'user:secret' --digest
