@@ -23,7 +23,7 @@ Curl
     .Получить("https://httpbin.org/get");
 ```
 
-Приведет к выполнению команды:
+Команда curl:
 
 ``` sh
 curl 'https://httpbin.org/get' --user 'access_key:secret_key' --aws-sigv4 'aws:amz:eu-west-1:s3'
