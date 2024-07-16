@@ -22,3 +22,9 @@
 ``` bsl
 Json = Curl.ПолучитьJson("https://example.com/v1/api");
 ```
+
+Пример приведет к выполнению команды:
+
+``` sh
+curl 'https://example.com/v1/api'
+```
