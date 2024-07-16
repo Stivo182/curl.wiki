@@ -23,7 +23,7 @@ Curl
     .Получить("https://httpbin.org/get");
 ```
 
-bash:
+Приведет к выполнению команды:
 
 ``` sh
 curl 'https://httpbin.org/get' --user 'user:secret' --digest
