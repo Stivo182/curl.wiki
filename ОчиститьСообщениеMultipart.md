@@ -1,12 +1,12 @@
 ### Синтаксис
 
 ``` bsl
-ОчиститьСодержимоеMultipart()
+ОчиститьСообщениеMultipart()
 ```
 
 ### Описание
 
-Очищает содержимое multipart.
+Очищает содержимое составного (multipart) сообщения.
 
 ### Пример
 
@@ -14,6 +14,6 @@
 Curl
    .ДобавитьФайлMultipart("file", "c:/path/to/file.pdf", "application/pdf", "ticket.pdf")
    .Отправить("https://httpbin.org/post")
-   .ОчиститьСодержимоеMultipart()
+   .ОчиститьСообщениеMultipart()
    .Отправить("https://httpbin.org/post", Новый Структура("Car", "Audi"));
 ```
