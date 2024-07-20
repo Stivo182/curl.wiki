@@ -20,7 +20,16 @@
 
 ``` bsl
 Curl
-   .ДобавитьФайлMultipart("file1", "c:/path/to/file.pdf", "application/pdf", "ticket.pdf")
-   .ДобавитьФайлMultipart("file2", "c:/path/to/booking.pdf")
-   .Отправить("https://httpbin.org/post");
+    .ДобавитьФайлMultipart("file1", "path/to/file.pdf", "application/pdf", "ticket.pdf")
+    .ДобавитьФайлMultipart("file2", "path/to/booking.pdf")
+    .Отправить("https://httpbin.org/post");
+```
+
+Команда curl:
+
+``` sh
+curl 'https://httpbin.org/post' \
+  --request 'POST' \
+  --form 'file1=@"path\to\file.pdf";filename=ticket.pdf;type=application/pdf' \
+  --form 'file2=@"path\to\booking.pdf"'
 ```
