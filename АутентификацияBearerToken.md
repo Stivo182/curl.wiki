@@ -24,3 +24,9 @@ Curl
     .АутентификацияBearerToken("token")
     .Получить("https://httpbin.org/get");
 ```
+
+Команда curl:
+
+``` sh
+curl "https://httpbin.org/get" --oauth2-bearer "token"
+```
