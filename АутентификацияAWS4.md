@@ -17,6 +17,8 @@
 
 (HTTP) Устанавливает AWS V4 Signature аутентификацию.
 
+### Пример
+
 ``` bsl
 Curl
     .АутентификацияAWS4("access_key", "secret_key", "eu-west-1", "s3")
