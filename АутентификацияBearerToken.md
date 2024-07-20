@@ -12,9 +12,12 @@
 
 ### Описание
 
-(IMAP LDAP POP3 SMTP HTTP) Устанавливает Bearer Token аутентификацию.
+Устанавливает Bearer Token аутентификацию.
 
-## Пример
+### Поддерживаемые протоколы:
+HTTP IMAP LDAP POP3 SMTP
+
+### Пример
 
 ``` bsl
 Curl
