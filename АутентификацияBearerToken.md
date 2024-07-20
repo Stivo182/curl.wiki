@@ -28,5 +28,5 @@ Curl
 Команда curl:
 
 ``` sh
-curl "https://httpbin.org/get" --oauth2-bearer "token"
+curl 'https://httpbin.org/get' --oauth2-bearer 'token'
 ```
