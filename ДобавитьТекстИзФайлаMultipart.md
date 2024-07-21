@@ -14,3 +14,19 @@
 ### Описание
 
 Добавляет текст из файла в составное (multipart) сообщение.
+
+### Пример
+
+``` bsl
+Curl
+    .ДобавитьТекстИзФайлаMultipart("LongText", "path/to/file.txt")
+    .Отправить("https://httpbin.org/post");
+```
+
+Команда curl:
+
+``` sh
+curl 'https://httpbin.org/post' \
+  --request 'POST' \
+  --form 'LongText=<"path\to\file.txt"'
+```
