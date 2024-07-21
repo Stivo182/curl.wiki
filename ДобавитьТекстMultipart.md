@@ -28,7 +28,6 @@ Curl
 
 ``` sh
 curl 'https://httpbin.org/post' \
-  --request 'POST' \
   --form 'Name="Tom";type=text/plain' \
   --form 'Age="45"'
 ```
