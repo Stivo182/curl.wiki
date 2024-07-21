@@ -27,6 +27,5 @@ Curl
 
 ``` sh
 curl 'https://httpbin.org/post' \
-  --request 'POST' \
   --form 'LongText=<"path\to\file.txt"'
 ```
