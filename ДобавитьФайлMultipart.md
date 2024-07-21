@@ -29,7 +29,6 @@ Curl
 
 ``` sh
 curl 'https://httpbin.org/post' \
-  --request 'POST' \
   --form 'file1=@"path\to\file.pdf";filename=ticket.pdf;type=application/pdf' \
   --form 'file2=@"path\to\booking.pdf"'
 ```
