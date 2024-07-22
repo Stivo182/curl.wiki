@@ -9,3 +9,9 @@
 ```bsl
 Curl.УказатьИсполняемыйФайл("path\to\curl.exe");
 ```
+
+### Linux
+
+``` sh
+sudo apt install curl
+```
